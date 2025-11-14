@@ -12,3 +12,9 @@ function isPrime(num) {
 }
 
 console.log(isPrime(7)); // example
+
+function evenOdd(num) {
+    return num % 2 === 0;
+}
+
+console.log(evenOdd(10)); // example
